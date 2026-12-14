@@ -389,6 +389,95 @@
 
   .spec-link:hover{ opacity: 0.75; }
 
+
+  /* ---------- CASE STUDIES ---------- */
+
+  .case-list{ display: flex; flex-direction: column; gap: 22px; }
+
+  .case{
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+
+  .case-meta{
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.03em;
+    margin-bottom: 6px;
+  }
+
+  .case h3{ font-size: 21px; margin-bottom: 18px; }
+
+  .case-row{
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 16px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14.5px;
+  }
+
+  .case-row span{
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    padding-top: 2px;
+  }
+
+  .case-row ul{ list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  .case-row li{ padding-left: 16px; position: relative; }
+  .case-row li::before{ content: '—'; position: absolute; left: 0; color: var(--line); }
+  .case-row strong{ font-weight: 600; }
+
+  @media (max-width: 620px){ .case-row{ grid-template-columns: 1fr; gap: 4px; } .case{ padding: 22px; } }
+
+  /* ---------- TESTIMONIAL ---------- */
+
+  .quote{
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 28px;
+    max-width: 720px;
+  }
+
+  .quote p{
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    line-height: 1.45;
+  }
+
+  .quote footer{
+    padding: 0;
+    margin-top: 18px;
+    display: block;
+    font-size: 14px;
+  }
+
+  .quote footer strong{ color: var(--ink); font-weight: 600; }
+
+  /* ---------- WORKSPACE ---------- */
+
+  .workspace{
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 36px;
+    align-items: center;
+  }
+
+  @media (max-width: 700px){ .workspace{ grid-template-columns: 1fr; } }
+
+  .workspace img{
+    width: 100%;
+    display: block;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+  }
+
+  .workspace .spec-list li{ font-size: 14.5px; }
+
   /* ---------- EXPERIENCE / AGENDA ---------- */
 
   .agenda{
@@ -590,7 +679,7 @@
     <div class="logo">HEZRON SAYCON</div>
     <nav>
       <a href="#skills">What I do</a>
-      <a href="#setup">Setup</a>
+      <a href="#cases">Case studies</a>
       <a href="#work">Experience</a>
       <a href="#background">Background</a>
       <a href="#contact">Contact</a>
@@ -600,11 +689,12 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="status-tag"><span class="status-dot"></span>Open to new clients — booking July 2026</div>
+    <div class="status-tag"><span class="status-dot"></span>Open to new clients — booking December 2026 to 2027</div>
     <h1>I run the operations<br>so you can run the <em>business.</em></h1>
     <p class="hero-sub">Executive Virtual Assistant with 8+ years managing inboxes, pipelines, and content for founders and sales teams — so nothing falls through the cracks while you focus on what actually grows the business.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://calendly.com/hezworkspace/30min" target="_blank" rel="noopener">Book a 30-min call</a>
+      <a class="btn btn-ghost" href="Hezron_Saycon_CV.pdf" download>Download CV ↓</a>
       <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1_Ej2rjofh4M7BWO3Fu-U381nQClvNryJ?usp=drive_link" target="_blank" rel="noopener">Sample projects 1 ↗</a>
       <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1d11HTaR82idQUpALbjMR4nzkEkG9jNX9?usp=drive_link" target="_blank" rel="noopener">Sample projects 2 ↗</a>
     </div>
@@ -633,8 +723,12 @@
         </div>
       </div>
       <div class="skill-group">
-        <h3>Executive &amp; Admin</h3>
+        <h3>Operations &amp; Admin</h3>
         <div class="tag-row">
+          <span class="tag">Dext receipt &amp; expense management</span>
+          <span class="tag">CRM project tracking</span>
+          <span class="tag">Recruitment &amp; interviewing</span>
+          <span class="tag">Legal document preparation</span>
           <span class="tag">Calendar &amp; inbox management</span>
           <span class="tag">Client coordination</span>
           <span class="tag">Project coordination</span>
@@ -676,63 +770,100 @@
           <span class="tag">Benefits management</span>
         </div>
       </div>
+      <div class="skill-group">
+        <h3>Tools I use</h3>
+        <div class="tag-row">
+          <span class="tag">Dext</span>
+          <span class="tag">CRM systems</span>
+          <span class="tag">Trello</span>
+          <span class="tag">Apollo</span>
+          <span class="tag">Calendly</span>
+          <span class="tag">Google Drive</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="setup">
+<section id="cases">
   <div class="wrap">
     <div class="section-head">
-      <h2>See it for yourself</h2>
-      <span class="section-num">02 / intro &amp; workspace</span>
+      <h2>Case studies</h2>
+      <span class="section-num">02 / selected work</span>
     </div>
-    <div class="video-grid">
-      <div>
-        <p class="video-label">Personal introduction</p>
-        <div class="video-frame">
-          <iframe src="https://www.loom.com/embed/b8ddf3dc901543748bd5e9145da75f11" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Hezron Saycon's introduction"></iframe>
-        </div>
-      </div>
-      <div>
-        <p class="video-label">Workspace &amp; setup</p>
-        <div class="video-frame">
-          <iframe src="https://drive.google.com/file/d/13L7Wy3lU9n2AkdXnL9Zlqe7I2mXlWFXv/preview" allow="autoplay" allowfullscreen loading="lazy" title="Hezron Saycon's workspace setup"></iframe>
-        </div>
-      </div>
+    <div class="case-list">
+
+      <article class="case">
+        <div class="case-meta">K&amp;S BUILDERS LTD · OPERATIONS MANAGER · 2026</div>
+        <h3>Bringing order to a construction company's back office</h3>
+        <div class="case-row"><span>Challenge</span><div>Several construction jobs running at once, with receipts, project updates, hiring, and paperwork spread across people and tools.</div></div>
+        <div class="case-row"><span>What I did</span><ul>
+          <li>Moved receipt and expense capture into Dext so records were ready for bookkeeping</li>
+          <li>Tracked every active construction project in the company CRM: progress, documents, and updates</li>
+          <li>Joined the talent acquisition team, screening and interviewing new-hire site workers</li>
+          <li>Drafted and delivered contracts, legal documents, and company forms</li>
+        </ul></div>
+        <div class="case-row"><span>Result</span><div>One place to check the status of every job, receipts ready for the books, and a steady flow of interviewed site workers.</div></div>
+        <div class="case-row"><span>Tools</span><div>Dext · CRM · Trello</div></div>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">NASCO · SALES DEVELOPMENT REPRESENTATIVE · 2026</div>
+        <h3>Building an outbound pipeline with Apollo</h3>
+        <div class="case-row"><span>Challenge</span><div>The sales team needed a steady supply of qualified leads and consistent follow-up.</div></div>
+        <div class="case-row"><span>What I did</span><ul>
+          <li>Built and optimized cold email sequences in Apollo</li>
+          <li>Validated prospect data so outreach reached the right people</li>
+          <li>Qualified leads through calls and email follow-up, then closed deals</li>
+        </ul></div>
+        <div class="case-row"><span>Result</span><div>Cleaner prospect lists, follow-up that didn't slip, and deals closed directly from the pipeline I built.</div></div>
+        <div class="case-row"><span>Tools</span><div>Apollo · CRM · Email</div></div>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">LAST PODCAST ON THE LEFT; TWISTED TRUTH MEDIA · 2025 – 2026</div>
+        <h3>Turning long podcast episodes into short-form content</h3>
+        <div class="case-row"><span>Challenge</span><div>Full-length episodes needed to reach new listeners on short-form social platforms.</div></div>
+        <div class="case-row"><span>What I did</span><ul>
+          <li>Cut episodes into short clips and designed graphics and thumbnails</li>
+          <li>Ran the content calendar and posting schedule across platforms</li>
+          <li>Tracked performance analytics and engaged with listener comments</li>
+        </ul></div>
+        <div class="case-row"><span>Result</span><div>A consistent publishing schedule, with every episode promoted through clips and graphics.</div></div>
+        <div class="case-row"><span>Tools</span><div>Video editing · Graphic design · Social media analytics</div></div>
+      </article>
+
     </div>
+  </div>
+</section>
 
-    <div class="reliability">
-      <p class="video-label" style="margin-top: 48px;">Ensuring my service to you</p>
-      <div class="spec-grid">
+<section id="testimonial">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What people say</h2>
+      <span class="section-num">03 / testimonial</span>
+    </div>
+    <blockquote class="quote">
+      <p>"Hezron is one of the most adaptable people I've worked with. Whatever we handed him, from receipts in Dext and tracking every job in our CRM to interviewing new site workers and preparing contracts, he figured it out fast and got it done. He's techy, resourceful, and made running operations on site a lot easier."</p>
+      <footer><strong>Melvin Aguirre</strong> · Onsite Overall Operations, K&amp;S Builders Ltd</footer>
+    </blockquote>
+  </div>
+</section>
 
-        <div class="spec-card">
-          <h4>Internet connection</h4>
-          <p class="spec-detail">Stable, tested connection with results verified on Speedtest.</p>
-          <a class="spec-link" href="https://www.speedtest.net/result/19388013104" target="_blank" rel="noopener">View live speed test result ↗</a>
-        </div>
-
-        <div class="spec-card">
-          <h4>Primary workstation</h4>
-          <ul class="spec-list">
-            <li>Intel Core i5, 7th Gen</li>
-            <li>16 GB RAM</li>
-            <li>GTX 1660 Super 6GB OC</li>
-            <li>4K camera</li>
-            <li>Condenser microphone</li>
-          </ul>
-        </div>
-
-        <div class="spec-card">
-          <h4>Backup device</h4>
-          <p class="spec-detail">A dedicated backup laptop stays on standby so client work is never interrupted by hardware issues.</p>
-          <ul class="spec-list">
-            <li>Huawei laptop</li>
-            <li>Intel Core i3, 11th Gen</li>
-            <li>8 GB RAM</li>
-          </ul>
-        </div>
-
-      </div>
+<section id="workspace">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>My workspace</h2>
+      <span class="section-num">04 / setup</span>
+    </div>
+    <div class="workspace">
+      <img src="workspace.jpg" alt="Hezron's home office: two monitors, one mounted vertically, a laptop on a stand, a condenser microphone on an arm, and a mesh office chair">
+      <ul class="spec-list">
+        <li>Dual monitors, one mounted vertically for inboxes, CRMs, and long documents</li>
+        <li>Laptop on standby as a backup, so work never stops for hardware issues</li>
+        <li>Condenser microphone and headset for clear calls</li>
+        <li>Dedicated home office set up for focused work</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -741,53 +872,44 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Experience</h2>
-      <span class="section-num">03 / work history</span>
+      <span class="section-num">05 / work history</span>
     </div>
     <div class="agenda">
 
       <div class="entry">
-        <div class="entry-date">MAR 2026 — JUL 2026</div>
-        <div class="entry-role">Sales Development Representative</div>
-        <div class="entry-org">Green World Renewable Energy</div>
+        <div class="entry-date">JUL 2026 — DEC 2026 · FULL-TIME</div>
+        <div class="entry-role">Operations Manager</div>
+        <div class="entry-org">K&amp;S Builders Ltd</div>
         <ul>
-          <li>Generated and qualified leads through outbound prospecting, driving new business opportunities</li>
-          <li>Handled inbound and outbound calls to move prospects through the sales pipeline</li>
-          <li>Managed email correspondence to support timely follow-up</li>
+          <li>Managed receipts and expense records in Dext, keeping documentation organized and ready for bookkeeping</li>
+          <li>Managed every active construction project in the company CRM, tracking progress, documents, and updates across jobs</li>
+          <li>Supported the talent acquisition team by screening and interviewing new-hire site workers</li>
+          <li>Created and delivered legal documents, contracts, and company forms to staff, clients, and partners</li>
+          <li>Handled calendar, email, social media, and graphic design, plus project tracking in Trello</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">MAR 2026 — SEP 2026 · PART-TIME</div>
+        <div class="entry-role">Sales Development Representative</div>
+        <div class="entry-org">NASCO</div>
+        <ul>
+          <li>Built and optimized cold email sequences in Apollo to support lead generation</li>
+          <li>Managed inboxes and validated prospect data for accurate, efficient outreach</li>
+          <li>Generated and qualified leads through outbound prospecting; managed calls and email follow-up</li>
           <li>Closed deals with prospective clients, contributing directly to revenue</li>
         </ul>
       </div>
 
       <div class="entry">
-        <div class="entry-date">AUG 2025 — FEB 2026 · PART-TIME</div>
-        <div class="entry-role">Sales Development Representative</div>
-        <div class="entry-org">NASCO</div>
-        <ul>
-          <li>Managed email inboxes and outbound mailboxes, building cold sequences in Apollo</li>
-          <li>Validated and qualified prospects, verifying contact details for accurate outreach</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">FEB 2025 — AUG 2025 · PART-TIME</div>
+        <div class="entry-date">AUG 2025 — JUN 2026 · PART-TIME</div>
         <div class="entry-role">Social Media Manager &amp; Content Creator</div>
-        <div class="entry-org">Last Podcast On The Left</div>
+        <div class="entry-org">Last Podcast On The Left; Twisted Truth Media</div>
         <ul>
-          <li>Repurposed podcast episodes into short-form clips for social distribution</li>
-          <li>Managed the posting schedule across platforms to maximize episode reach</li>
-          <li>Designed graphics and thumbnails for episode promotion</li>
+          <li>Repurposed podcast episodes into short-form clips and designed graphics and thumbnails for promotion</li>
+          <li>Managed content calendars and posting schedules across platforms to maximize reach</li>
+          <li>Tracked performance analytics to refine posting strategy and content mix</li>
           <li>Engaged with listener comments and messages to strengthen community relationships</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">OCT 2024 — JAN 2025 · PART-TIME</div>
-        <div class="entry-role">Social Media Manager &amp; Content Creator</div>
-        <div class="entry-org">Twisted Truth Media</div>
-        <ul>
-          <li>Planned and managed the social content calendar across platforms to grow audience reach</li>
-          <li>Created short-form video clips and graphics to promote content and drive engagement</li>
-          <li>Tracked performance metrics to refine posting strategy and content mix</li>
-          <li>Coordinated with the media team to keep messaging consistent across channels</li>
         </ul>
       </div>
 
@@ -813,6 +935,16 @@
       </div>
 
       <div class="entry">
+        <div class="entry-date">JUL 2021 — AUG 2022 · PART-TIME</div>
+        <div class="entry-role">Sales Development Representative</div>
+        <div class="entry-org">Rocket Level Commercial</div>
+        <ul>
+          <li>Drove B2B and B2C lead generation and closed deals for a restoration company serving primarily Servpro franchise clients</li>
+          <li>Managed CRM records, inbox, and calendar scheduling, and validated prospect data for accurate, efficient outreach</li>
+        </ul>
+      </div>
+
+      <div class="entry">
         <div class="entry-date">NOV 2020 — FEB 2023 · PART-TIME</div>
         <div class="entry-role">Administrative Assistant &amp; Channels Moderator</div>
         <div class="entry-org">Bored Punks of Society</div>
@@ -823,7 +955,7 @@
       </div>
 
       <div class="entry">
-        <div class="entry-date">2018 — 2020</div>
+        <div class="entry-date">2018 — 2020 · PART-TIME, 5 HRS/DAY</div>
         <div class="entry-role">Customer Service Representative</div>
         <div class="entry-org">Walmart Family Mobile</div>
         <ul>
@@ -854,7 +986,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Background</h2>
-      <span class="section-num">04 / education &amp; recognition</span>
+      <span class="section-num">06 / education &amp; recognition</span>
     </div>
     <div class="two-col">
       <div>
